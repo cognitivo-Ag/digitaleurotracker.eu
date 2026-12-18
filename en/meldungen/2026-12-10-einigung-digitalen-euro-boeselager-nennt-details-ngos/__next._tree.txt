@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/2r_4t5xc2uyq1.css","style"]
+:HC["/",""]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"id","t":"d","k":"2026-12-10-einigung-digitalen-euro-boeselager-nennt-details-ngos","s":[]},"h":65632,"c":"$Q4"}]]
+2:[["children",{"s":"meldungen","h":131136,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":[]},"h":196656,"c":"$Q2"}]]
+0:{"b":"j9QqXCDhkUW2xU2EBFA_-","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

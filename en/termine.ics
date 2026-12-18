@@ -1,0 +1,206 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//digitaleurotracker.eu//Termine//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Digital euro: dates
+X-WR-CALDESC:Dates from the timeline of the Digital Euro Tracker. Independe
+ nt information service. Not a service of the ECB or any EU institution.
+BEGIN:VEVENT
+UID:2021-07-14-ezb-rat-projektstart-en@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20210714
+DTEND;VALUE=DATE:20210715
+SUMMARY:ECB Governing Council decides to launch the project and the investi
+ gation phase
+DESCRIPTION:Date from the digital euro timeline. Independent information se
+ rvice. Not a service of the ECB or any EU institution.
+URL:https://digitaleurotracker.eu/en/zeitplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2021-10-01-beginn-untersuchungsphase-en@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20211001
+DTEND;VALUE=DATE:20211002
+SUMMARY:October 2021: Start of the investigation phase
+DESCRIPTION:Only the period is known: October 2021. The calendar day is the
+  first day of this period. Independent information service. Not a service 
+ of the ECB or any EU institution.
+URL:https://digitaleurotracker.eu/en/zeitplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2023-06-28-gesetzesvorschlag-kommission-en@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20230628
+DTEND;VALUE=DATE:20230629
+SUMMARY:European Commission presents the legislative proposal on the digita
+ l euro
+DESCRIPTION:Date from the digital euro timeline. Independent information se
+ rvice. Not a service of the ECB or any EU institution.
+URL:https://digitaleurotracker.eu/en/meldungen/2023-06-28-kommission-gesetz
+ esvorschlag/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2023-11-01-beginn-vorbereitungsphase-en@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:Start of the ECB's preparation phase
+DESCRIPTION:Date from the digital euro timeline. Independent information se
+ rvice. Not a service of the ECB or any EU institution.
+URL:https://digitaleurotracker.eu/en/meldungen/2023-10-18-ezb-vorbereitungs
+ phase/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-10-30-ezb-rat-naechste-phase-en@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20251030
+DTEND;VALUE=DATE:20251031
+SUMMARY:ECB Governing Council decides on the transition to the next project
+  phase
+DESCRIPTION:Date from the digital euro timeline. Independent information se
+ rvice. Not a service of the ECB or any EU institution.
+URL:https://digitaleurotracker.eu/en/meldungen/2025-10-30-ezb-naechste-phas
+ e/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-12-19-rat-verhandlungsmandat-en@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20251219
+DTEND;VALUE=DATE:20251220
+SUMMARY:Council sets its negotiating position on the regulation
+DESCRIPTION:Date from the digital euro timeline. Independent information se
+ rvice. Not a service of the ECB or any EU institution.
+URL:https://digitaleurotracker.eu/en/zeitplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-03-05-aufruf-zahlungsdienstleister-en@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:ECB opens the call for payment service providers for the pilot (dea
+ dline 14 May 2026)
+DESCRIPTION:Date from the digital euro timeline. Independent information se
+ rvice. Not a service of the ECB or any EU institution.
+URL:https://digitaleurotracker.eu/en/meldungen/2025-11-28-eurosystem-laedt-
+ zahlungsdienstleister-ein/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-06-23-econ-position-en@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260623
+DTEND;VALUE=DATE:20260624
+SUMMARY:Parliament's Economic and Monetary Affairs Committee adopts its pos
+ ition on the regulation (43 votes to 14)
+DESCRIPTION:Date from the digital euro timeline. Independent information se
+ rvice. Not a service of the ECB or any EU institution.
+URL:https://digitaleurotracker.eu/en/zeitplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-07-09-plenum-verhandlungsmandat-en@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260709
+DTEND;VALUE=DATE:20260710
+SUMMARY:Parliament's plenary confirms the negotiating mandate (416 votes to
+  169)
+DESCRIPTION:Date from the digital euro timeline. Independent information se
+ rvice. Not a service of the ECB or any EU institution.
+URL:https://digitaleurotracker.eu/en/zeitplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-07-13-trilog-beginn-en@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260714
+SUMMARY:First trilogue round of Parliament\, Council and Commission on the 
+ regulation
+DESCRIPTION:Date from the digital euro timeline. Independent information se
+ rvice. Not a service of the ECB or any EU institution.
+URL:https://digitaleurotracker.eu/en/zeitplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-07-14-auswahl-zahlungsdienstleister-en@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:ECB announces the 36 selected payment service providers
+DESCRIPTION:Date from the digital euro timeline. Independent information se
+ rvice. Not a service of the ECB or any EU institution.
+URL:https://digitaleurotracker.eu/en/meldungen/2026-07-14-ezb-waehlt-36-zah
+ lungsdienstleister/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-15-aufruf-online-haendler-en@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Additional call for online and mobile merchants for the pilot (dead
+ line 27 October 2026)
+DESCRIPTION:Date from the digital euro timeline. Independent information se
+ rvice. Not a service of the ECB or any EU institution.
+URL:https://digitaleurotracker.eu/en/zeitplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-vorlaeufige-einigung-verordnung-en@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Provisional agreement between Parliament and Council on the regulat
+ ion\; formal adoption is still pending
+DESCRIPTION:Date from the digital euro timeline. Independent information se
+ rvice. Not a service of the ECB or any EU institution.
+URL:https://digitaleurotracker.eu/en/zeitplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-auswahl-haendler-en@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Early 2027: Announcement of the merchants selected for the pilot
+DESCRIPTION:Only the period is known: Early 2027. The calendar day is the f
+ irst day of this period. Independent information service. Not a service of
+  the ECB or any EU institution.
+URL:https://digitaleurotracker.eu/en/meldungen/2026-11-10-cipollone-econ-pi
+ lot-trilog/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-01-pilotbetrieb-en@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Second half of 2027: Planned start of the 12-month pilot
+DESCRIPTION:Only the period is known: Second half of 2027. The calendar day
+  is the first day of this period. Independent information service. Not a s
+ ervice of the ECB or any EU institution.
+URL:https://digitaleurotracker.eu/en/meldungen/2026-07-14-ezb-waehlt-36-zah
+ lungsdienstleister/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-07-01-pilotende-en@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20280701
+DTEND;VALUE=DATE:20280702
+SUMMARY:Second half of 2028: Notional end of the pilot after 12 months\; an
+  extension of up to 6 months is possible
+DESCRIPTION:Only the period is known: Second half of 2028. The calendar day
+  is the first day of this period. Independent information service. Not a s
+ ervice of the ECB or any EU institution.
+URL:https://digitaleurotracker.eu/en/zeitplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

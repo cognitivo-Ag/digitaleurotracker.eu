@@ -1,0 +1,249 @@
+{
+  "quelle": "Digitaler-Euro-Tracker",
+  "url": "https://digitaleurotracker.eu/de/offene-daten/",
+  "titel": "Termine",
+  "beschreibung": "Termine des Zeitplans; `anzeige` steht für Zeiträume ohne festen Tag.",
+  "sprache": "de",
+  "stand": "2026-12-14",
+  "lizenz": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "namensnennung": "Digitaler-Euro-Tracker, cognitivo AG"
+  },
+  "hinweis": "Unabhängiges Informationsangebot. Kein Angebot der EZB oder einer EU-Einrichtung.",
+  "daten": [
+    {
+      "date": "2021-07-14",
+      "title": "EZB-Rat beschließt den Start des Projekts und die Untersuchungsphase",
+      "sources": [
+        {
+          "name": "EZB-Pressemitteilung vom 14. Juli 2021: Das Eurosystem startet Projekt zum digitalen Euro",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2021/html/ecb.pr210714~d99198ea23.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "id": "2021-07-14-ezb-rat-projektstart"
+    },
+    {
+      "date": "2021-10-01",
+      "title": "Beginn der Untersuchungsphase",
+      "anzeige": "Oktober 2021",
+      "sources": [
+        {
+          "name": "EZB-Pressemitteilung vom 14. Juli 2021: Das Eurosystem startet Projekt zum digitalen Euro",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2021/html/ecb.pr210714~d99198ea23.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "EZB-Pressemitteilung vom 18. Oktober 2023: Eurosystem startet nächste Phase des Projekts zum digitalen Euro",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2023/html/ecb.pr231018~111a014ae7.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "id": "2021-10-01-beginn-untersuchungsphase"
+    },
+    {
+      "date": "2023-06-28",
+      "title": "EU-Kommission legt den Gesetzesvorschlag zum digitalen Euro vor",
+      "meldung": "2023-06-28-kommission-gesetzesvorschlag",
+      "sources": [
+        {
+          "name": "Vorschlag für eine Verordnung zur Einführung des digitalen Euro, COM(2023) 369 (EUR-Lex)",
+          "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52023PC0369",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "id": "2023-06-28-gesetzesvorschlag-kommission"
+    },
+    {
+      "date": "2023-11-01",
+      "title": "Beginn der Vorbereitungsphase der EZB",
+      "meldung": "2023-10-18-ezb-vorbereitungsphase",
+      "id": "2023-11-01-beginn-vorbereitungsphase"
+    },
+    {
+      "date": "2025-10-30",
+      "title": "EZB-Rat beschließt den Übergang in die nächste Projektphase",
+      "meldung": "2025-10-30-ezb-naechste-phase",
+      "id": "2025-10-30-ezb-rat-naechste-phase"
+    },
+    {
+      "date": "2025-12-19",
+      "title": "Rat legt seine Verhandlungsposition zur Verordnung fest",
+      "sources": [
+        {
+          "name": "Rat der EU: Verhandlungsmandat zum digitalen Euro, Dok. 16695/25 (Dezember 2025)",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-16695-2025-INIT/en/pdf",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Eunews vom 19. Dezember 2025: Digital Euro: Council agrees position to negotiate with Parliament",
+          "url": "https://www.eunews.it/en/2025/12/19/digital-euro-council-agrees-position-to-negotiate-with-parliament/",
+          "lang": "en",
+          "paywall": false,
+          "typ": "presse",
+          "meinung": false
+        }
+      ],
+      "id": "2025-12-19-rat-verhandlungsmandat"
+    },
+    {
+      "date": "2026-03-05",
+      "title": "EZB eröffnet den Aufruf an Zahlungsdienstleister für den Pilot (Frist bis 14. Mai 2026)",
+      "meldung": "2025-11-28-eurosystem-laedt-zahlungsdienstleister-ein",
+      "sources": [
+        {
+          "name": "EZB-Meldung vom 5. März 2026: Call for payment service providers to participate in digital euro pilot now open",
+          "url": "https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews260305.en.html",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "id": "2026-03-05-aufruf-zahlungsdienstleister"
+    },
+    {
+      "date": "2026-06-23",
+      "title": "Wirtschaftsausschuss des Parlaments beschließt seine Position zur Verordnung (43 zu 14 Stimmen)",
+      "sources": [
+        {
+          "name": "Europäisches Parlament: Pressemitteilung vom 23. Juni 2026 zur Position des Wirtschaftsausschusses",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20260622IPR45912/digital-euro-meps-want-to-ensure-sovereignty-privacy-and-financial-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "id": "2026-06-23-econ-position"
+    },
+    {
+      "date": "2026-07-09",
+      "title": "Plenum des Parlaments bestätigt das Verhandlungsmandat (416 zu 169 Stimmen)",
+      "sources": [
+        {
+          "name": "Europäisches Parlament: Pressemitteilung vom 9. Juli 2026 zum Beginn der Verhandlungen",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20260708IPR46377/digital-euro-meps-ready-to-start-negotiations",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "id": "2026-07-09-plenum-verhandlungsmandat"
+    },
+    {
+      "date": "2026-07-13",
+      "title": "Erste Trilogrunde von Parlament, Rat und Kommission zur Verordnung",
+      "sources": [
+        {
+          "name": "Agence Europe, 13. Juli 2026: Start of European Parliament/EU Council negotiations on digital euro",
+          "url": "https://agenceurope.eu/en/bulletin/article/13908/33/start-of-european-parliament-eu-council-negotiations-on-digital-euro",
+          "lang": "en",
+          "paywall": false,
+          "typ": "presse",
+          "meinung": false
+        }
+      ],
+      "id": "2026-07-13-trilog-beginn"
+    },
+    {
+      "date": "2026-07-14",
+      "title": "EZB gibt die 36 ausgewählten Zahlungsdienstleister bekannt",
+      "meldung": "2026-07-14-ezb-waehlt-36-zahlungsdienstleister",
+      "id": "2026-07-14-auswahl-zahlungsdienstleister"
+    },
+    {
+      "date": "2026-09-15",
+      "title": "Zusätzlicher Aufruf an Online- und Mobilhändler für den Pilot (Frist bis 27. Oktober 2026)",
+      "sources": [
+        {
+          "name": "EZB-Meldung vom 15. September 2026: Call for online and mobile merchants to participate in digital euro pilot now open",
+          "url": "https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews260915.en.html",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "id": "2026-09-15-aufruf-online-haendler"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Vorläufige Einigung von Parlament und Rat über die Verordnung; die förmliche Annahme steht noch aus",
+      "sources": [
+        {
+          "name": "Europäisches Parlament: Pressemitteilung vom 10. Dezember 2026 „Digital euro deal: innovation to secure sovereignty, privacy and stability“",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Rat der EU: Pressemitteilung vom 10. Dezember 2026 „Single currency package: Council and Parliament secure agreement on digital euro and cash safeguards“",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "id": "2026-12-10-vorlaeufige-einigung-verordnung"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Bekanntgabe der für den Pilot ausgewählten Händler",
+      "anzeige": "Anfang 2027",
+      "meldung": "2026-11-10-cipollone-econ-pilot-trilog",
+      "id": "2027-01-01-auswahl-haendler"
+    },
+    {
+      "date": "2027-07-01",
+      "title": "Geplanter Start des 12-monatigen Pilotbetriebs",
+      "anzeige": "2. Halbjahr 2027",
+      "meldung": "2026-07-14-ezb-waehlt-36-zahlungsdienstleister",
+      "id": "2027-07-01-pilotbetrieb"
+    },
+    {
+      "date": "2028-07-01",
+      "title": "Rechnerisches Ende des Pilotbetriebs nach 12 Monaten; eine Verlängerung um bis zu 6 Monate ist möglich",
+      "anzeige": "2. Halbjahr 2028",
+      "sources": [
+        {
+          "name": "EZB: Pilotprojekt zum digitalen Euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/pilot/html/index.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "EZB: FAQs on the digital euro pilot (Stand 28. Oktober 2026)",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/pilot/html/ecb.faq-digital-euro-pilot.en.html",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "id": "2028-07-01-pilotende"
+    }
+  ]
+}

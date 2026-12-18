@@ -1,0 +1,951 @@
+{
+  "quelle": "Digital Euro Tracker",
+  "url": "https://digitaleurotracker.eu/en/offene-daten/",
+  "titel": "Pilot",
+  "beschreibung": "Details of the pilot and participation by country with participants.",
+  "sprache": "en",
+  "uebersetzung": "Machine-translated from German. German version: https://digitaleurotracker.eu/de/daten/pilot.json",
+  "stand": "2026-12-14",
+  "lizenz": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "namensnennung": "Digitaler-Euro-Tracker, cognitivo AG"
+  },
+  "hinweis": "Independent information service. Not a service of the ECB or any EU institution.",
+  "daten": {
+    "pilot": {
+      "start": "2027-07-01",
+      "startAnzeige": "second half of 2027",
+      "dauer": "12 months",
+      "beschreibung": "In the pilot, the Eurosystem is testing a beta version of the digital euro under real conditions: staff of the ECB and of 19 national central banks use it to pay in everyday life, for example in canteens, in shops, from person to person and online. Some of the payment service providers hold their accounts, others onboard selected merchants; some take on both roles. The beta version is not legal tender, and participation is unpaid. The ECB will decide whether the digital euro is issued only after the regulation has been adopted.",
+      "fakten": [
+        {
+          "label": "Planned start",
+          "wert": "second half of 2027",
+          "detail": "Runs for 12 months, extension of up to 6 months possible"
+        },
+        {
+          "label": "Payment service providers",
+          "wert": "36",
+          "detail": "selected from more than 50 applications"
+        },
+        {
+          "label": "Central banks",
+          "wert": "19",
+          "detail": "plus the ECB; their staff make the payments. Bulgaria and Malta take part as observers"
+        },
+        {
+          "label": "Merchants",
+          "wert": "Selection under way",
+          "detail": "Result expected in early 2027"
+        }
+      ],
+      "ablauf": [
+        {
+          "titel": "Preparation (first half of 2026)",
+          "text": "Call for payment service providers from 5 March to 14 May 2026, review of the applications by the ECB and central banks, announcement of the 36 selected providers on 14 July 2026."
+        },
+        {
+          "titel": "Development (from the third quarter of 2026)",
+          "text": "After signing the participation agreement, the providers develop their pilot services, connect to the Eurosystem's platform, test and onboard users. The participating central banks recruit in-store merchants; for online and mobile merchants, an ECB call ran until 27 October 2026, and the selection is to be announced in early 2027."
+        },
+        {
+          "titel": "Operation (from the second half of 2027)",
+          "text": "12 months of payments with the beta version: functionality, processes and user experience are tested, and an extension of up to 6 months is possible. The results are to feed into the preparation of a possible issuance."
+        }
+      ],
+      "aktualisiert": "2026-12-09",
+      "sources": [
+        {
+          "name": "ECB: FAQs on the digital euro pilot (as of 28 October 2026)",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/pilot/html/ecb.faq-digital-euro-pilot.en.html",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "ECB: Digital euro progress report – From vision to readiness (2 December 2026)",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/progress/html/ecb.depro261202.en.html",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "ECB: Digital euro pilot project",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/pilot/html/index.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "ECB: Digital euro pilot",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/pilot/html/index.en.html",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "ECB announcement of 28 November 2025: Eurosystem to invite payment service providers to participate in digital euro pilot",
+          "url": "https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews251128.en.html",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Speech by Piero Cipollone to the ECON Committee, 10 November 2026: Cash and the digital euro: two sides of the same coin",
+          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261110~9422461bad.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ]
+    },
+    "laender": [
+      {
+        "land": "AT",
+        "zentralbank": true,
+        "teilnehmer": [
+          {
+            "name": "BAWAG P.S.K.",
+            "art": "bank"
+          },
+          {
+            "name": "Raiffeisen Bank International AG",
+            "art": "bank"
+          }
+        ],
+        "aktualisiert": "2026-11-13",
+        "sources": [
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB press release, 14 July 2026: ECB selects 36 payment service providers to join digital euro pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "Annex: list of the 36 selected payment service providers (PDF)",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714_annex~c288e08e03.en.pdf",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "at"
+      },
+      {
+        "land": "BE",
+        "zentralbank": true,
+        "teilnehmer": [],
+        "aktualisiert": "2026-11-16",
+        "sources": [
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB: Digital euro pilot",
+            "url": "https://www.ecb.europa.eu/euro/digital_euro/pilot/html/index.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "be"
+      },
+      {
+        "land": "BG",
+        "zentralbank": false,
+        "teilnehmer": [],
+        "hinweis": "This country's central bank is not one of the 19 central banks where the pilot is taking place. According to the ECB, it takes part as an observer and contributes to the Eurosystem's internal working sessions. The ECB gives no reason.",
+        "aktualisiert": "2026-12-09",
+        "sources": [
+          {
+            "name": "ECB: Digital euro progress report – From vision to readiness (2 December 2026)",
+            "url": "https://www.ecb.europa.eu/euro/digital_euro/progress/html/ecb.depro261202.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB: Digital euro pilot",
+            "url": "https://www.ecb.europa.eu/euro/digital_euro/pilot/html/index.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "bg"
+      },
+      {
+        "land": "CY",
+        "zentralbank": true,
+        "teilnehmer": [
+          {
+            "name": "Bank of Cyprus Public Company Limited",
+            "art": "bank"
+          },
+          {
+            "name": "JCC Payment Systems Ltd",
+            "art": "zahlungsdienstleister"
+          }
+        ],
+        "aktualisiert": "2026-11-13",
+        "sources": [
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB press release, 14 July 2026: ECB selects 36 payment service providers to join digital euro pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "Annex: list of the 36 selected payment service providers (PDF)",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714_annex~c288e08e03.en.pdf",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "cy"
+      },
+      {
+        "land": "DE",
+        "zentralbank": true,
+        "teilnehmer": [
+          {
+            "name": "Deutsche Bank AG",
+            "art": "bank"
+          },
+          {
+            "name": "DZ BANK AG",
+            "art": "bank"
+          },
+          {
+            "name": "Landesbank Hessen-Thüringen Girozentrale (Helaba)",
+            "art": "bank"
+          },
+          {
+            "name": "PAYONE GmbH",
+            "art": "zahlungsdienstleister"
+          },
+          {
+            "name": "RS2 Financial Services GmbH",
+            "art": "zahlungsdienstleister"
+          }
+        ],
+        "aktualisiert": "2026-11-13",
+        "sources": [
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB press release, 14 July 2026: ECB selects 36 payment service providers to join digital euro pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "Annex: list of the 36 selected payment service providers (PDF)",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714_annex~c288e08e03.en.pdf",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "de"
+      },
+      {
+        "land": "EE",
+        "zentralbank": true,
+        "teilnehmer": [],
+        "aktualisiert": "2026-11-16",
+        "sources": [
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB: Digital euro pilot",
+            "url": "https://www.ecb.europa.eu/euro/digital_euro/pilot/html/index.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "ee"
+      },
+      {
+        "land": "ES",
+        "zentralbank": true,
+        "teilnehmer": [
+          {
+            "name": "CECABANK S.A.",
+            "art": "bank"
+          },
+          {
+            "name": "Uinku Payments Entidad de Pago S.L.U.",
+            "art": "zahlungsdienstleister"
+          }
+        ],
+        "aktualisiert": "2026-11-13",
+        "sources": [
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB press release, 14 July 2026: ECB selects 36 payment service providers to join digital euro pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "Annex: list of the 36 selected payment service providers (PDF)",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714_annex~c288e08e03.en.pdf",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "es"
+      },
+      {
+        "land": "FI",
+        "zentralbank": true,
+        "teilnehmer": [
+          {
+            "name": "OP Retail Customers plc",
+            "art": "bank"
+          }
+        ],
+        "aktualisiert": "2026-11-13",
+        "sources": [
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB press release, 14 July 2026: ECB selects 36 payment service providers to join digital euro pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "Annex: list of the 36 selected payment service providers (PDF)",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714_annex~c288e08e03.en.pdf",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "fi"
+      },
+      {
+        "land": "FR",
+        "zentralbank": true,
+        "teilnehmer": [
+          {
+            "name": "BPCE",
+            "art": "bank"
+          }
+        ],
+        "aktualisiert": "2026-11-13",
+        "sources": [
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB press release, 14 July 2026: ECB selects 36 payment service providers to join digital euro pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "Annex: list of the 36 selected payment service providers (PDF)",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714_annex~c288e08e03.en.pdf",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "fr"
+      },
+      {
+        "land": "GR",
+        "zentralbank": true,
+        "teilnehmer": [
+          {
+            "name": "Cooperative Bank of Chania Cooperative of Limited Liabilities",
+            "art": "bank"
+          },
+          {
+            "name": "National Bank of Greece S.A.",
+            "art": "bank"
+          },
+          {
+            "name": "Piraeus Bank S.A.",
+            "art": "bank"
+          }
+        ],
+        "aktualisiert": "2026-11-13",
+        "sources": [
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB press release, 14 July 2026: ECB selects 36 payment service providers to join digital euro pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "Annex: list of the 36 selected payment service providers (PDF)",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714_annex~c288e08e03.en.pdf",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "gr"
+      },
+      {
+        "land": "HR",
+        "zentralbank": true,
+        "teilnehmer": [
+          {
+            "name": "Corvus Pay d.o.o.",
+            "art": "zahlungsdienstleister"
+          },
+          {
+            "name": "Raiffeisenbank Austria d.d.",
+            "art": "bank"
+          }
+        ],
+        "aktualisiert": "2026-11-13",
+        "sources": [
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB press release, 14 July 2026: ECB selects 36 payment service providers to join digital euro pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "Annex: list of the 36 selected payment service providers (PDF)",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714_annex~c288e08e03.en.pdf",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "hr"
+      },
+      {
+        "land": "IE",
+        "zentralbank": true,
+        "teilnehmer": [
+          {
+            "name": "Stripe Technology Europe, Limited",
+            "art": "zahlungsdienstleister"
+          },
+          {
+            "name": "SumUp Limited",
+            "art": "zahlungsdienstleister"
+          }
+        ],
+        "aktualisiert": "2026-11-13",
+        "sources": [
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB press release, 14 July 2026: ECB selects 36 payment service providers to join digital euro pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "Annex: list of the 36 selected payment service providers (PDF)",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714_annex~c288e08e03.en.pdf",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "ie"
+      },
+      {
+        "land": "IT",
+        "zentralbank": true,
+        "teilnehmer": [
+          {
+            "name": "Banca Monte dei Paschi di Siena S.p.A.",
+            "art": "bank"
+          },
+          {
+            "name": "Banca Sella S.p.A.",
+            "art": "bank"
+          },
+          {
+            "name": "Isybank S.p.A.",
+            "art": "bank"
+          },
+          {
+            "name": "Nexi Payments S.p.A.",
+            "art": "zahlungsdienstleister"
+          },
+          {
+            "name": "Numia S.p.A.",
+            "art": "zahlungsdienstleister"
+          },
+          {
+            "name": "Poste Italiane S.p.A.",
+            "art": "zahlungsdienstleister"
+          },
+          {
+            "name": "UniCredit S.p.A.",
+            "art": "bank"
+          }
+        ],
+        "aktualisiert": "2026-11-13",
+        "sources": [
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB press release, 14 July 2026: ECB selects 36 payment service providers to join digital euro pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "Annex: list of the 36 selected payment service providers (PDF)",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714_annex~c288e08e03.en.pdf",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "it"
+      },
+      {
+        "land": "LT",
+        "zentralbank": true,
+        "teilnehmer": [
+          {
+            "name": "Revolut Bank UAB",
+            "art": "bank"
+          }
+        ],
+        "aktualisiert": "2026-11-13",
+        "sources": [
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB press release, 14 July 2026: ECB selects 36 payment service providers to join digital euro pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "Annex: list of the 36 selected payment service providers (PDF)",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714_annex~c288e08e03.en.pdf",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "lt"
+      },
+      {
+        "land": "LU",
+        "zentralbank": true,
+        "teilnehmer": [
+          {
+            "name": "Satispay Europe S.A.",
+            "art": "zahlungsdienstleister"
+          },
+          {
+            "name": "Worldline Financial Services (Europe) S.A.",
+            "art": "zahlungsdienstleister"
+          }
+        ],
+        "aktualisiert": "2026-11-13",
+        "sources": [
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB press release, 14 July 2026: ECB selects 36 payment service providers to join digital euro pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "Annex: list of the 36 selected payment service providers (PDF)",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714_annex~c288e08e03.en.pdf",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "lu"
+      },
+      {
+        "land": "LV",
+        "zentralbank": true,
+        "teilnehmer": [],
+        "aktualisiert": "2026-11-16",
+        "sources": [
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB: Digital euro pilot",
+            "url": "https://www.ecb.europa.eu/euro/digital_euro/pilot/html/index.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "lv"
+      },
+      {
+        "land": "MT",
+        "zentralbank": false,
+        "teilnehmer": [],
+        "hinweis": "This country's central bank is not one of the 19 central banks where the pilot is taking place. According to the ECB, it takes part as an observer and contributes to the Eurosystem's internal working sessions. The ECB gives no reason.",
+        "aktualisiert": "2026-12-09",
+        "sources": [
+          {
+            "name": "ECB: Digital euro progress report – From vision to readiness (2 December 2026)",
+            "url": "https://www.ecb.europa.eu/euro/digital_euro/progress/html/ecb.depro261202.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB: Digital euro pilot",
+            "url": "https://www.ecb.europa.eu/euro/digital_euro/pilot/html/index.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "mt"
+      },
+      {
+        "land": "NL",
+        "zentralbank": true,
+        "teilnehmer": [
+          {
+            "name": "Adyen N.V.",
+            "art": "zahlungsdienstleister"
+          }
+        ],
+        "aktualisiert": "2026-11-13",
+        "sources": [
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB press release, 14 July 2026: ECB selects 36 payment service providers to join digital euro pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "Annex: list of the 36 selected payment service providers (PDF)",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714_annex~c288e08e03.en.pdf",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "nl"
+      },
+      {
+        "land": "PT",
+        "zentralbank": true,
+        "teilnehmer": [
+          {
+            "name": "Banco Comercial Português, S.A.",
+            "art": "bank"
+          },
+          {
+            "name": "Caixa Geral de Depósitos, S.A.",
+            "art": "bank"
+          },
+          {
+            "name": "Unicre – Instituição Financeira de Crédito, S.A.",
+            "art": "bank"
+          }
+        ],
+        "aktualisiert": "2026-11-13",
+        "sources": [
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB press release, 14 July 2026: ECB selects 36 payment service providers to join digital euro pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "Annex: list of the 36 selected payment service providers (PDF)",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714_annex~c288e08e03.en.pdf",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "pt"
+      },
+      {
+        "land": "SI",
+        "zentralbank": true,
+        "teilnehmer": [
+          {
+            "name": "Nova Ljubljanska banka d.d. (NLB)",
+            "art": "bank"
+          }
+        ],
+        "aktualisiert": "2026-11-13",
+        "sources": [
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB press release, 14 July 2026: ECB selects 36 payment service providers to join digital euro pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "Annex: list of the 36 selected payment service providers (PDF)",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714_annex~c288e08e03.en.pdf",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "si"
+      },
+      {
+        "land": "SK",
+        "zentralbank": true,
+        "teilnehmer": [
+          {
+            "name": "Tatra banka, a.s.",
+            "art": "bank"
+          }
+        ],
+        "aktualisiert": "2026-11-13",
+        "sources": [
+          {
+            "name": "ECB press release of 14 July 2026: ECB selects 36 payment service providers for the pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.de.html",
+            "lang": "de",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "ECB press release, 14 July 2026: ECB selects 36 payment service providers to join digital euro pilot",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714~8cd07d9d45.en.html",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          },
+          {
+            "name": "Annex: list of the 36 selected payment service providers (PDF)",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260714_annex~c288e08e03.en.pdf",
+            "lang": "en",
+            "paywall": false,
+            "typ": "amtlich",
+            "meinung": false
+          }
+        ],
+        "id": "sk"
+      }
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//digitaleurotracker.eu//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Digitaler Euro: Termine
+X-WR-CALDESC:Termine aus dem Zeitplan des Digitaler-Euro-Trackers. Unabhän
+ giges Informationsangebot. Kein Angebot der EZB oder einer EU-Einrichtung.
+BEGIN:VEVENT
+UID:2021-07-14-ezb-rat-projektstart@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20210714
+DTEND;VALUE=DATE:20210715
+SUMMARY:EZB-Rat beschließt den Start des Projekts und die Untersuchungspha
+ se
+DESCRIPTION:Termin aus dem Zeitplan zum digitalen Euro. Unabhängiges Infor
+ mationsangebot. Kein Angebot der EZB oder einer EU-Einrichtung.
+URL:https://digitaleurotracker.eu/de/zeitplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2021-10-01-beginn-untersuchungsphase@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20211001
+DTEND;VALUE=DATE:20211002
+SUMMARY:Oktober 2021: Beginn der Untersuchungsphase
+DESCRIPTION:Bekannt ist nur der Zeitraum: Oktober 2021. Der Kalendertag ist
+  der erste Tag dieses Zeitraums. Unabhängiges Informationsangebot. Kein A
+ ngebot der EZB oder einer EU-Einrichtung.
+URL:https://digitaleurotracker.eu/de/zeitplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2023-06-28-gesetzesvorschlag-kommission@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20230628
+DTEND;VALUE=DATE:20230629
+SUMMARY:EU-Kommission legt den Gesetzesvorschlag zum digitalen Euro vor
+DESCRIPTION:Termin aus dem Zeitplan zum digitalen Euro. Unabhängiges Infor
+ mationsangebot. Kein Angebot der EZB oder einer EU-Einrichtung.
+URL:https://digitaleurotracker.eu/de/meldungen/2023-06-28-kommission-gesetz
+ esvorschlag/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2023-11-01-beginn-vorbereitungsphase@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:Beginn der Vorbereitungsphase der EZB
+DESCRIPTION:Termin aus dem Zeitplan zum digitalen Euro. Unabhängiges Infor
+ mationsangebot. Kein Angebot der EZB oder einer EU-Einrichtung.
+URL:https://digitaleurotracker.eu/de/meldungen/2023-10-18-ezb-vorbereitungs
+ phase/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-10-30-ezb-rat-naechste-phase@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20251030
+DTEND;VALUE=DATE:20251031
+SUMMARY:EZB-Rat beschließt den Übergang in die nächste Projektphase
+DESCRIPTION:Termin aus dem Zeitplan zum digitalen Euro. Unabhängiges Infor
+ mationsangebot. Kein Angebot der EZB oder einer EU-Einrichtung.
+URL:https://digitaleurotracker.eu/de/meldungen/2025-10-30-ezb-naechste-phas
+ e/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-12-19-rat-verhandlungsmandat@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20251219
+DTEND;VALUE=DATE:20251220
+SUMMARY:Rat legt seine Verhandlungsposition zur Verordnung fest
+DESCRIPTION:Termin aus dem Zeitplan zum digitalen Euro. Unabhängiges Infor
+ mationsangebot. Kein Angebot der EZB oder einer EU-Einrichtung.
+URL:https://digitaleurotracker.eu/de/zeitplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-03-05-aufruf-zahlungsdienstleister@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:EZB eröffnet den Aufruf an Zahlungsdienstleister für den Pilot (F
+ rist bis 14. Mai 2026)
+DESCRIPTION:Termin aus dem Zeitplan zum digitalen Euro. Unabhängiges Infor
+ mationsangebot. Kein Angebot der EZB oder einer EU-Einrichtung.
+URL:https://digitaleurotracker.eu/de/meldungen/2025-11-28-eurosystem-laedt-
+ zahlungsdienstleister-ein/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-06-23-econ-position@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260623
+DTEND;VALUE=DATE:20260624
+SUMMARY:Wirtschaftsausschuss des Parlaments beschließt seine Position zur 
+ Verordnung (43 zu 14 Stimmen)
+DESCRIPTION:Termin aus dem Zeitplan zum digitalen Euro. Unabhängiges Infor
+ mationsangebot. Kein Angebot der EZB oder einer EU-Einrichtung.
+URL:https://digitaleurotracker.eu/de/zeitplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-07-09-plenum-verhandlungsmandat@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260709
+DTEND;VALUE=DATE:20260710
+SUMMARY:Plenum des Parlaments bestätigt das Verhandlungsmandat (416 zu 169
+  Stimmen)
+DESCRIPTION:Termin aus dem Zeitplan zum digitalen Euro. Unabhängiges Infor
+ mationsangebot. Kein Angebot der EZB oder einer EU-Einrichtung.
+URL:https://digitaleurotracker.eu/de/zeitplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-07-13-trilog-beginn@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260714
+SUMMARY:Erste Trilogrunde von Parlament\, Rat und Kommission zur Verordnung
+DESCRIPTION:Termin aus dem Zeitplan zum digitalen Euro. Unabhängiges Infor
+ mationsangebot. Kein Angebot der EZB oder einer EU-Einrichtung.
+URL:https://digitaleurotracker.eu/de/zeitplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-07-14-auswahl-zahlungsdienstleister@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:EZB gibt die 36 ausgewählten Zahlungsdienstleister bekannt
+DESCRIPTION:Termin aus dem Zeitplan zum digitalen Euro. Unabhängiges Infor
+ mationsangebot. Kein Angebot der EZB oder einer EU-Einrichtung.
+URL:https://digitaleurotracker.eu/de/meldungen/2026-07-14-ezb-waehlt-36-zah
+ lungsdienstleister/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-15-aufruf-online-haendler@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Zusätzlicher Aufruf an Online- und Mobilhändler für den Pilot (F
+ rist bis 27. Oktober 2026)
+DESCRIPTION:Termin aus dem Zeitplan zum digitalen Euro. Unabhängiges Infor
+ mationsangebot. Kein Angebot der EZB oder einer EU-Einrichtung.
+URL:https://digitaleurotracker.eu/de/zeitplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-vorlaeufige-einigung-verordnung@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Vorläufige Einigung von Parlament und Rat über die Verordnung\; d
+ ie förmliche Annahme steht noch aus
+DESCRIPTION:Termin aus dem Zeitplan zum digitalen Euro. Unabhängiges Infor
+ mationsangebot. Kein Angebot der EZB oder einer EU-Einrichtung.
+URL:https://digitaleurotracker.eu/de/zeitplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-auswahl-haendler@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Anfang 2027: Bekanntgabe der für den Pilot ausgewählten Händler
+DESCRIPTION:Bekannt ist nur der Zeitraum: Anfang 2027. Der Kalendertag ist 
+ der erste Tag dieses Zeitraums. Unabhängiges Informationsangebot. Kein An
+ gebot der EZB oder einer EU-Einrichtung.
+URL:https://digitaleurotracker.eu/de/meldungen/2026-11-10-cipollone-econ-pi
+ lot-trilog/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-01-pilotbetrieb@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:2. Halbjahr 2027: Geplanter Start des 12-monatigen Pilotbetriebs
+DESCRIPTION:Bekannt ist nur der Zeitraum: 2. Halbjahr 2027. Der Kalendertag
+  ist der erste Tag dieses Zeitraums. Unabhängiges Informationsangebot. Ke
+ in Angebot der EZB oder einer EU-Einrichtung.
+URL:https://digitaleurotracker.eu/de/meldungen/2026-07-14-ezb-waehlt-36-zah
+ lungsdienstleister/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-07-01-pilotende@digitaleurotracker.eu
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20280701
+DTEND;VALUE=DATE:20280702
+SUMMARY:2. Halbjahr 2028: Rechnerisches Ende des Pilotbetriebs nach 12 Mona
+ ten\; eine Verlängerung um bis zu 6 Monate ist möglich
+DESCRIPTION:Bekannt ist nur der Zeitraum: 2. Halbjahr 2028. Der Kalendertag
+  ist der erste Tag dieses Zeitraums. Unabhängiges Informationsangebot. Ke
+ in Angebot der EZB oder einer EU-Einrichtung.
+URL:https://digitaleurotracker.eu/de/zeitplan/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

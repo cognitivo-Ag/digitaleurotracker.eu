@@ -1,0 +1,422 @@
+{
+  "quelle": "Digitaler-Euro-Tracker",
+  "url": "https://digitaleurotracker.eu/de/offene-daten/",
+  "titel": "Fragen und Antworten",
+  "beschreibung": "Die Grundfragen mit Antworten und Quellen.",
+  "sprache": "de",
+  "stand": "2026-12-14",
+  "lizenz": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "namensnennung": "Digitaler-Euro-Tracker, cognitivo AG"
+  },
+  "hinweis": "Unabhängiges Informationsangebot. Kein Angebot der EZB oder einer EU-Einrichtung.",
+  "daten": [
+    {
+      "frage": "Was ist der digitale Euro?",
+      "antwort": "Digitales Zentralbankgeld des Eurosystems für Zahlungen im Euroraum, gedacht als Ergänzung zum Bargeld. Nutzerinnen und Nutzer würden ihn über Banken und andere Zahlungsdienstleister bekommen und online wie offline damit zahlen. Anders als Kryptowerte oder Stablecoins ist er eine Forderung gegen die Zentralbank, so wie Bargeld.",
+      "sources": [
+        {
+          "name": "EZB: Der digitale Euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Vergleich mit Bargeld und Giralgeld",
+          "ziel": "/funktionsweise/#vergleich"
+        }
+      ]
+    },
+    {
+      "frage": "Ersetzt der digitale Euro das Bargeld?",
+      "antwort": "Nein. Der Kommissionsvorschlag sieht den digitalen Euro ausdrücklich als Ergänzung vor. Ein zweiter Vorschlag im selben Paket soll den Status des Euro-Bargelds als gesetzliches Zahlungsmittel und seine Verfügbarkeit sichern. Auch darauf haben sich Parlament und Rat am 10. Dezember 2026 vorläufig geeinigt: Unternehmen sollen Bargeld von ihrer Kundschaft nicht ablehnen dürfen, und wesentliche Dienstleistungen, die die Mitgliedstaaten bestimmen, sollen sich immer bar bezahlen lassen.",
+      "sources": [
+        {
+          "name": "Vorschlag für eine Verordnung zur Einführung des digitalen Euro, COM(2023) 369 (EUR-Lex)",
+          "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52023PC0369",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Europäisches Parlament: Pressemitteilung vom 10. Dezember 2026 „Digital euro deal: innovation to secure sovereignty, privacy and stability“",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ]
+    },
+    {
+      "frage": "Wann kommt der digitale Euro?",
+      "antwort": "Erst wenn die EU-Verordnung in Kraft ist; ob und wann er ausgegeben wird, entscheidet danach der EZB-Rat. Parlament und Rat haben sich am 10. Dezember 2026 vorläufig auf die Verordnung geeinigt; förmlich annehmen müssen beide sie noch. Außerdem plant die EZB einen Pilotbetrieb von 12 Monaten ab dem 2. Halbjahr 2027 mit 36 Zahlungsdienstleistern, ausgewählten Händlern und Beschäftigten des Eurosystems. Beschließt sie die Ausgabe, soll nach der Einigung eine Vorbereitungszeit von mindestens 24 Monaten folgen. Ein Jahr für die erste Ausgabe nennt die EZB derzeit nicht; 2025 hatte sie 2029 angestrebt, sofern die Verordnung 2026 verabschiedet wird.",
+      "sources": [
+        {
+          "name": "EZB-Pressemitteilung vom 30. Oktober 2025",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr251030~8c5b5beef0.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "EZB: Pilotprojekt zum digitalen Euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/pilot/html/index.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Europäisches Parlament: Pressemitteilung vom 10. Dezember 2026 „Digital euro deal: innovation to secure sovereignty, privacy and stability“",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "EZB: Digital euro, Einstiegsseite (englische Fassung, Stand Dezember 2026)",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "EZB: Fortschrittsbericht „From vision to readiness“ (2. Dezember 2026)",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/progress/html/ecb.depro261202.en.html",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Zeitplan",
+          "ziel": "/zeitplan/"
+        },
+        {
+          "label": "Pilot",
+          "ziel": "/pilot/"
+        }
+      ]
+    },
+    {
+      "frage": "Wer gibt den digitalen Euro aus, und wer bietet ihn an?",
+      "antwort": "Ausgeben würde ihn das Eurosystem, also die EZB und die nationalen Zentralbanken. Zu den Menschen käme er über Banken und andere Zahlungsdienstleister, die Konten oder Wallets führen. Nach der vorläufigen Einigung von Parlament und Rat sollen alle Zahlungsdienstleister ihn anbieten dürfen, neben Banken etwa auch E-Geld-Institute, Postämter und regulierte Anbieter von Kryptowerte-Dienstleistungen. Die Basisdienste sollen für Privatpersonen kostenlos sein.",
+      "sources": [
+        {
+          "name": "Vorschlag für eine Verordnung zur Einführung des digitalen Euro, COM(2023) 369 (EUR-Lex)",
+          "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52023PC0369",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Europäisches Parlament: Pressemitteilung vom 10. Dezember 2026 „Digital euro deal: innovation to secure sovereignty, privacy and stability“",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Wer beteiligt ist",
+          "ziel": "/funktionsweise/#beteiligte"
+        }
+      ]
+    },
+    {
+      "frage": "Ist der digitale Euro programmierbares Geld?",
+      "antwort": "Nein. Der Kommissionsvorschlag schließt aus, dass der digitale Euro programmierbares Geld ist: Er behält immer seinen vollen Wert und ist nicht auf bestimmte Zwecke, Orte oder Fristen beschränkt. Bedingte Zahlungen, etwa eine automatische Zahlung bei Lieferung, wären Dienste der Anbieter, keine Eigenschaft des Geldes.",
+      "sources": [
+        {
+          "name": "Vorschlag für eine Verordnung zur Einführung des digitalen Euro, COM(2023) 369 (EUR-Lex)",
+          "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52023PC0369",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Anwendungsfälle",
+          "ziel": "/funktionsweise/#anwendungsfaelle"
+        }
+      ]
+    },
+    {
+      "frage": "Was ist die Haltegrenze?",
+      "antwort": "Eine Obergrenze für den Betrag, den eine Person in digitalen Euro halten darf. Sie soll verhindern, dass in großem Umfang Einlagen von Banken abfließen. Nach der vorläufigen Einigung von Parlament und Rat vom 10. Dezember 2026 soll die EZB sie festlegen, innerhalb einer EU-Obergrenze, die der Rat auf Empfehlung der EZB bestimmt. Für Unternehmen könnte die EZB eine andere Grenze festlegen, auch null. Einen Betrag nennen die Mitteilungen zur Einigung nicht; EZB-Präsidentin Christine Lagarde sprach laut Reuters am 9. Dezember 2026 von rund 3.000 € je Person.",
+      "sources": [
+        {
+          "name": "EZB: Der digitale Euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Europäisches Parlament: Pressemitteilung vom 10. Dezember 2026 „Digital euro deal: innovation to secure sovereignty, privacy and stability“",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Reuters vom 10. Dezember 2026: EU institutions agree on legal framework for digital euro (über Yahoo Finance)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/eu-institutions-agree-legal-framework-031645523.html",
+          "lang": "en",
+          "paywall": false,
+          "typ": "presse",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Diskurs: Haltegrenze",
+          "ziel": "/diskurs/#haltegrenze"
+        }
+      ]
+    },
+    {
+      "frage": "Wie steht es um den Datenschutz?",
+      "antwort": "Nach den Plänen des Eurosystems sollen Offline-Zahlungen ähnlich privat sein wie Bargeld: Zahlende und Empfangende tauschen die Daten direkt zwischen ihren Geräten aus. Bei Online-Zahlungen würden die Zahlungsdienstleister nur die Daten sehen, die sie für die Abwicklung und für gesetzliche Pflichten brauchen; das Eurosystem soll Nutzerinnen und Nutzer nicht identifizieren können. In ihrer vorläufigen Einigung halten Parlament und Rat fest, dass Zahlungen ohne Offenlegung personenbezogener Daten geprüft werden sollen und die EZB keinen Zugriff auf die Identität der Nutzerinnen und Nutzer haben soll.",
+      "sources": [
+        {
+          "name": "EZB: Der digitale Euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Europäisches Parlament: Pressemitteilung vom 10. Dezember 2026 „Digital euro deal: innovation to secure sovereignty, privacy and stability“",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Wer welche Daten sieht",
+          "ziel": "/funktionsweise/#daten"
+        },
+        {
+          "label": "Diskurs: Offline-Funktion und Datenschutz",
+          "ziel": "/diskurs/#offline-und-datenschutz"
+        }
+      ]
+    },
+    {
+      "frage": "Kostet der digitale Euro etwas?",
+      "antwort": "Für Privatpersonen sollen die Basisdienste kostenlos sein: ein Konto eröffnen, Geld auf- und entladen, zahlen und Geld empfangen. Nach der vorläufigen Einigung von Parlament und Rat vom 10. Dezember 2026 sollen auch indirekte Entgelte dafür verboten sein, etwa Kontoführungsgebühren, Gebühren bei Inaktivität oder die Pflicht, Zusatzdienste mitzubuchen, und Zahlungen zwischen Privatpersonen ganz kostenlos. Ob Anbieter für das Auf- und Entladen mit Bargeld ein Entgelt verlangen dürfen, wie es der Rat vorsah, geht aus der Pressemitteilung des Parlaments nicht hervor. Zusatzdienste der Anbieter, etwa bedingte Zahlungen, können kosten. Händler würden ein Entgelt an ihren Zahlungsdienstleister zahlen; dafür soll eine durchschnittliche Obergrenze für den Euroraum gelten, niedrigere nationale Obergrenzen sollen vorgehen; Zahlungen bis 10 € sollen für Händler entgeltfrei sein. Das Eurosystem selbst will für die Abwicklung keine Gebühren erheben.",
+      "sources": [
+        {
+          "name": "EZB: Fragen und Antworten zum digitalen Euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Vorschlag für eine Verordnung zur Einführung des digitalen Euro, COM(2023) 369 (EUR-Lex)",
+          "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52023PC0369",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Rat der EU: Verhandlungsmandat zum digitalen Euro, Dok. 16695/25 (Dezember 2025)",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-16695-2025-INIT/en/pdf",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Europäisches Parlament: Pressemitteilung vom 10. Dezember 2026 „Digital euro deal: innovation to secure sovereignty, privacy and stability“",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Diskurs: Händlerentgelte",
+          "ziel": "/diskurs/#haendlerentgelte"
+        }
+      ]
+    },
+    {
+      "frage": "Muss ich den digitalen Euro nutzen?",
+      "antwort": "Nein, für Privatpersonen ist keine Pflicht vorgesehen; Bargeld und die heutigen Zahlungsmittel bleiben. Eine Pflicht träfe die andere Seite: Nach der vorläufigen Einigung von Parlament und Rat sollen die meisten Unternehmen den digitalen Euro annehmen müssen. Ausgenommen sein sollen laut Parlament Selbstständige sowie Kleinstunternehmen, die nur Bargeld annehmen. An der Ladenkasse sollen Unternehmen laut Rat 18 Monate nach der Einführung des digitalen Euro Zeit für die Umstellung haben. Nach dem Kommissionsvorschlag müssten Banken ihn ihrer Kundschaft auf Wunsch anbieten.",
+      "sources": [
+        {
+          "name": "Europäische Kommission: Fragen und Antworten zum digitalen Euro und zum gesetzlichen Zahlungsmittel Bargeld",
+          "url": "https://finance.ec.europa.eu/digital-finance/digital-euro/frequently-asked-questions-digital-euro-and-legal-tender-cash_en",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "EZB: Fragen und Antworten zum digitalen Euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Europäisches Parlament: Pressemitteilung vom 10. Dezember 2026 „Digital euro deal: innovation to secure sovereignty, privacy and stability“",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Reuters vom 10. Dezember 2026: EU institutions agree on legal framework for digital euro (über Yahoo Finance)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/eu-institutions-agree-legal-framework-031645523.html",
+          "lang": "en",
+          "paywall": false,
+          "typ": "presse",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Vergleich mit Bargeld und Giralgeld",
+          "ziel": "/funktionsweise/#vergleich"
+        }
+      ]
+    },
+    {
+      "frage": "Brauche ich dafür ein Bankkonto?",
+      "antwort": "Sie bräuchten ein Konto für den digitalen Euro bei einer Bank oder einem anderen Zahlungsdienstleister, aber nicht zwingend ein Girokonto. Nach der vorläufigen Einigung von Parlament und Rat sollen alle Menschen im Euroraum Zugang haben. Wer kein herkömmliches Zahlungskonto hat, eine Behinderung oder geringe digitale Kenntnisse, soll den digitalen Euro auf Wunsch bei eigens benannten Anbietern bekommen. Wer ein Girokonto hat, kann es verknüpfen und Guthaben automatisch auf- und entladen lassen.",
+      "sources": [
+        {
+          "name": "EZB: Fragen und Antworten zum digitalen Euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Europäische Kommission: Fragen und Antworten zum digitalen Euro und zum gesetzlichen Zahlungsmittel Bargeld",
+          "url": "https://finance.ec.europa.eu/digital-finance/digital-euro/frequently-asked-questions-digital-euro-and-legal-tender-cash_en",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Europäisches Parlament: Pressemitteilung vom 10. Dezember 2026 „Digital euro deal: innovation to secure sovereignty, privacy and stability“",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Wer beteiligt ist",
+          "ziel": "/funktionsweise/#beteiligte"
+        }
+      ]
+    },
+    {
+      "frage": "Gibt es Zinsen auf digitale Euro?",
+      "antwort": "Nein. Guthaben in digitalen Euro sollen nicht verzinst werden, so wie Bargeld. Der digitale Euro ist als Zahlungsmittel gedacht, nicht als Geldanlage; dazu passt die Haltegrenze.",
+      "sources": [
+        {
+          "name": "EZB: Fragen und Antworten zum digitalen Euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Vergleich mit Bargeld und Giralgeld",
+          "ziel": "/funktionsweise/#vergleich"
+        }
+      ]
+    },
+    {
+      "frage": "Worin unterscheidet er sich von Wero oder PayPal?",
+      "antwort": "Wero und PayPal sind private Bezahlverfahren: Sie bewegen Guthaben bei Banken oder beim Anbieter, und ob ein Händler sie annimmt, entscheidet er selbst. Der digitale Euro wäre Zentralbankgeld mit dem Status eines gesetzlichen Zahlungsmittels, einheitlich im ganzen Euroraum und auch offline nutzbar. Ersetzen soll er private Angebote nicht: Nach Angaben der EZB können europäische Lösungen den digitalen Euro einbinden, etwa gemeinsam auf einer Karte oder in einer Wallet.",
+      "sources": [
+        {
+          "name": "EZB: Fragen und Antworten zum digitalen Euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Wie eine Zahlung läuft",
+          "ziel": "/funktionsweise/#zahlungsfluss"
+        }
+      ]
+    },
+    {
+      "frage": "Kann ich am Pilot teilnehmen?",
+      "antwort": "Die breite Öffentlichkeit ist nicht vorgesehen. Im Pilot zahlen Beschäftigte der EZB und von 19 nationalen Zentralbanken; dazu kommen 36 Zahlungsdienstleister und ausgewählte Händler. Der Aufruf der EZB an Online- und Mobilhändler endete am 27. Oktober 2026; die Auswahl soll Anfang 2027 bekanntgegeben werden. Händler vor Ort gewinnen die beteiligten Zentralbanken direkt oder über eigene Aufrufe.",
+      "sources": [
+        {
+          "name": "EZB: Pilotprojekt zum digitalen Euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/pilot/html/index.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "EZB-Meldung vom 15. September 2026: Call for online and mobile merchants to participate in digital euro pilot now open",
+          "url": "https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews260915.en.html",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Pilot",
+          "ziel": "/pilot/"
+        }
+      ]
+    }
+  ]
+}

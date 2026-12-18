@@ -1,0 +1,423 @@
+{
+  "quelle": "Digital Euro Tracker",
+  "url": "https://digitaleurotracker.eu/en/offene-daten/",
+  "titel": "Questions and answers",
+  "beschreibung": "The basic questions with answers and sources.",
+  "sprache": "en",
+  "uebersetzung": "Machine-translated from German. German version: https://digitaleurotracker.eu/de/daten/faq.json",
+  "stand": "2026-12-14",
+  "lizenz": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "namensnennung": "Digitaler-Euro-Tracker, cognitivo AG"
+  },
+  "hinweis": "Independent information service. Not a service of the ECB or any EU institution.",
+  "daten": [
+    {
+      "frage": "What is the digital euro?",
+      "antwort": "Digital central bank money of the Eurosystem for payments in the euro area, intended as a complement to cash. Users would obtain it through banks and other payment service providers and pay with it both online and offline. Unlike crypto-assets or stablecoins, it is a claim on the central bank, just like cash.",
+      "sources": [
+        {
+          "name": "ECB: The digital euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Comparison with cash and commercial bank money",
+          "ziel": "/funktionsweise/#vergleich"
+        }
+      ]
+    },
+    {
+      "frage": "Will the digital euro replace cash?",
+      "antwort": "No. The Commission proposal explicitly envisages the digital euro as a complement. A second proposal in the same package is intended to safeguard the legal tender status of euro cash and its availability. Parliament and Council also reached a provisional agreement on this on 10 December 2026: businesses are not to be allowed to refuse cash from their customers, and essential services determined by the Member States are always to be payable in cash.",
+      "sources": [
+        {
+          "name": "Proposal for a regulation on the establishment of the digital euro, COM(2023) 369 (EUR-Lex)",
+          "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52023PC0369",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "European Parliament: press release of 10 December 2026 “Digital euro deal: innovation to secure sovereignty, privacy and stability”",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ]
+    },
+    {
+      "frage": "When is the digital euro coming?",
+      "antwort": "Only once the EU regulation has entered into force; after that, the ECB Governing Council decides whether and when it will be issued. Parliament and Council reached a provisional agreement on the regulation on 10 December 2026; both still have to adopt it formally. In addition, the ECB is planning a 12-month pilot from the second half of 2027 with 36 payment service providers, selected merchants and Eurosystem staff. If it decides on issuance, a preparation period of at least 24 months is to follow under the agreement. The ECB currently does not name a year for first issuance; in 2025 it had been aiming for 2029, provided the regulation is adopted in 2026.",
+      "sources": [
+        {
+          "name": "ECB press release of 30 October 2025",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr251030~8c5b5beef0.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "ECB: Digital euro pilot project",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/pilot/html/index.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "European Parliament: press release of 10 December 2026 “Digital euro deal: innovation to secure sovereignty, privacy and stability”",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "ECB: Digital euro, landing page (English version, as of December 2026)",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "ECB: progress report “From vision to readiness” (2 December 2026)",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/progress/html/ecb.depro261202.en.html",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Timeline",
+          "ziel": "/zeitplan/"
+        },
+        {
+          "label": "Pilot",
+          "ziel": "/pilot/"
+        }
+      ]
+    },
+    {
+      "frage": "Who issues the digital euro, and who offers it?",
+      "antwort": "It would be issued by the Eurosystem, i.e. the ECB and the national central banks. It would reach people through banks and other payment service providers that maintain accounts or wallets. Under the provisional agreement between Parliament and Council, all payment service providers are to be allowed to offer it, including, besides banks, e-money institutions, post offices and regulated crypto-asset service providers. The basic services are to be free of charge for private individuals.",
+      "sources": [
+        {
+          "name": "Proposal for a regulation on the establishment of the digital euro, COM(2023) 369 (EUR-Lex)",
+          "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52023PC0369",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "European Parliament: press release of 10 December 2026 “Digital euro deal: innovation to secure sovereignty, privacy and stability”",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Who is involved",
+          "ziel": "/funktionsweise/#beteiligte"
+        }
+      ]
+    },
+    {
+      "frage": "Is the digital euro programmable money?",
+      "antwort": "No. The Commission proposal rules out the digital euro being programmable money: it always retains its full value and is not restricted to particular purposes, places or time periods. Conditional payments, such as an automatic payment on delivery, would be services offered by providers, not a property of the money.",
+      "sources": [
+        {
+          "name": "Proposal for a regulation on the establishment of the digital euro, COM(2023) 369 (EUR-Lex)",
+          "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52023PC0369",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Use cases",
+          "ziel": "/funktionsweise/#anwendungsfaelle"
+        }
+      ]
+    },
+    {
+      "frage": "What is the holding limit?",
+      "antwort": "A cap on the amount a person may hold in digital euro. It is intended to prevent large-scale outflows of deposits from banks. Under the provisional agreement between Parliament and Council of 10 December 2026, the ECB is to set it, within an EU ceiling determined by the Council on a recommendation from the ECB. The ECB could set a different limit for businesses, including zero. The announcements on the agreement do not mention an amount; according to Reuters, ECB President Christine Lagarde spoke on 9 December 2026 of around €3,000 per person.",
+      "sources": [
+        {
+          "name": "ECB: The digital euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "European Parliament: press release of 10 December 2026 “Digital euro deal: innovation to secure sovereignty, privacy and stability”",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Reuters, 10 December 2026: EU institutions agree on legal framework for digital euro (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/eu-institutions-agree-legal-framework-031645523.html",
+          "lang": "en",
+          "paywall": false,
+          "typ": "presse",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Debate: holding limit",
+          "ziel": "/diskurs/#haltegrenze"
+        }
+      ]
+    },
+    {
+      "frage": "What about privacy?",
+      "antwort": "Under the Eurosystem's plans, offline payments are to offer a level of privacy similar to cash: payers and payees exchange the data directly between their devices. For online payments, payment service providers would see only the data they need for processing and for legal obligations; the Eurosystem is not to be able to identify users. In their provisional agreement, Parliament and Council state that payments are to be verified without disclosure of personal data and that the ECB is not to have access to users' identities.",
+      "sources": [
+        {
+          "name": "ECB: The digital euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "European Parliament: press release of 10 December 2026 “Digital euro deal: innovation to secure sovereignty, privacy and stability”",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Who sees which data",
+          "ziel": "/funktionsweise/#daten"
+        },
+        {
+          "label": "Debate: offline functionality and privacy",
+          "ziel": "/diskurs/#offline-und-datenschutz"
+        }
+      ]
+    },
+    {
+      "frage": "Does the digital euro cost anything?",
+      "antwort": "For private individuals, the basic services are to be free of charge: opening an account, funding and defunding, paying and receiving money. Under the provisional agreement between Parliament and Council of 10 December 2026, indirect charges for these are also to be prohibited, such as account management fees, inactivity fees or the obligation to sign up for additional services, and payments between private individuals are to be entirely free of charge. Whether providers may charge a fee for funding and defunding with cash, as the Council had envisaged, is not clear from Parliament's press release. Additional services offered by providers, such as conditional payments, may come at a cost. Merchants would pay a fee to their payment service provider; this is to be subject to an average cap for the euro area, with lower national caps taking precedence; payments of up to €10 are to be free of charge for merchants. The Eurosystem itself does not intend to charge any fees for settlement.",
+      "sources": [
+        {
+          "name": "ECB: Questions and answers on the digital euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Proposal for a regulation on the establishment of the digital euro, COM(2023) 369 (EUR-Lex)",
+          "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52023PC0369",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Council of the EU: negotiating mandate on the digital euro, doc. 16695/25 (December 2025)",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-16695-2025-INIT/en/pdf",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "European Parliament: press release of 10 December 2026 “Digital euro deal: innovation to secure sovereignty, privacy and stability”",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Debate: merchant fees",
+          "ziel": "/diskurs/#haendlerentgelte"
+        }
+      ]
+    },
+    {
+      "frage": "Do I have to use the digital euro?",
+      "antwort": "No, no obligation is planned for private individuals; cash and today's means of payment remain. An obligation would apply to the other side: under the provisional agreement between Parliament and Council, most businesses are to be required to accept the digital euro. According to Parliament, the self-employed and micro-enterprises that only accept cash are to be exempt. According to the Council, businesses are to have 18 months after the introduction of the digital euro to adapt at the point of sale. Under the Commission proposal, banks would have to offer it to their customers on request.",
+      "sources": [
+        {
+          "name": "European Commission: Questions and answers on the digital euro and on cash as legal tender",
+          "url": "https://finance.ec.europa.eu/digital-finance/digital-euro/frequently-asked-questions-digital-euro-and-legal-tender-cash_en",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "ECB: Questions and answers on the digital euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "European Parliament: press release of 10 December 2026 “Digital euro deal: innovation to secure sovereignty, privacy and stability”",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Reuters, 10 December 2026: EU institutions agree on legal framework for digital euro (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/eu-institutions-agree-legal-framework-031645523.html",
+          "lang": "en",
+          "paywall": false,
+          "typ": "presse",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Comparison with cash and commercial bank money",
+          "ziel": "/funktionsweise/#vergleich"
+        }
+      ]
+    },
+    {
+      "frage": "Do I need a bank account for it?",
+      "antwort": "You would need a digital euro account with a bank or another payment service provider, but not necessarily a current account. Under the provisional agreement between Parliament and Council, everyone in the euro area is to have access. Anyone who does not have a conventional payment account, has a disability or has limited digital skills is to be able to obtain the digital euro on request from specially designated providers. Anyone who has a current account can link it and have their balance funded and defunded automatically.",
+      "sources": [
+        {
+          "name": "ECB: Questions and answers on the digital euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "European Commission: Questions and answers on the digital euro and on cash as legal tender",
+          "url": "https://finance.ec.europa.eu/digital-finance/digital-euro/frequently-asked-questions-digital-euro-and-legal-tender-cash_en",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "European Parliament: press release of 10 December 2026 “Digital euro deal: innovation to secure sovereignty, privacy and stability”",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Who is involved",
+          "ziel": "/funktionsweise/#beteiligte"
+        }
+      ]
+    },
+    {
+      "frage": "Is there interest on digital euro holdings?",
+      "antwort": "No. Digital euro holdings are not to bear interest, just like cash. The digital euro is intended as a means of payment, not as an investment; the holding limit is consistent with this.",
+      "sources": [
+        {
+          "name": "ECB: Questions and answers on the digital euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Comparison with cash and commercial bank money",
+          "ziel": "/funktionsweise/#vergleich"
+        }
+      ]
+    },
+    {
+      "frage": "How does it differ from Wero or PayPal?",
+      "antwort": "Wero and PayPal are private payment solutions: they move balances held at banks or with the provider, and each merchant decides for itself whether to accept them. The digital euro would be central bank money with legal tender status, uniform across the entire euro area and also usable offline. It is not intended to replace private offerings: according to the ECB, European solutions can integrate the digital euro, for example together on one card or in one wallet.",
+      "sources": [
+        {
+          "name": "ECB: Questions and answers on the digital euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "How a payment works",
+          "ziel": "/funktionsweise/#zahlungsfluss"
+        }
+      ]
+    },
+    {
+      "frage": "Can I take part in the pilot?",
+      "antwort": "Participation by the general public is not planned. In the pilot, staff of the ECB and of 19 national central banks make payments; in addition, there are 36 payment service providers and selected merchants. The ECB's call to online and mobile merchants closed on 27 October 2026; the selection is to be announced in early 2027. The participating central banks recruit in-store merchants directly or through their own calls.",
+      "sources": [
+        {
+          "name": "ECB: Digital euro pilot project",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/pilot/html/index.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "ECB news of 15 September 2026: Call for online and mobile merchants to participate in digital euro pilot now open",
+          "url": "https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews260915.en.html",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "verweise": [
+        {
+          "label": "Pilot",
+          "ziel": "/pilot/"
+        }
+      ]
+    }
+  ]
+}

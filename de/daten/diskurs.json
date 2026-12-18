@@ -1,0 +1,287 @@
+{
+  "quelle": "Digitaler-Euro-Tracker",
+  "url": "https://digitaleurotracker.eu/de/offene-daten/",
+  "titel": "Diskurs",
+  "beschreibung": "Offene Punkte im Gesetzgebungsverfahren mit Stand, Positionen und Quellen.",
+  "sprache": "de",
+  "stand": "2026-12-14",
+  "lizenz": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "namensnennung": "Digitaler-Euro-Tracker, cognitivo AG"
+  },
+  "hinweis": "Unabhängiges Informationsangebot. Kein Angebot der EZB oder einer EU-Einrichtung.",
+  "daten": [
+    {
+      "title": "Haltegrenze für Privatpersonen",
+      "kurz": "Wie viele digitale Euro darf eine Person halten, und wer legt die Grenze fest? Nach der vorläufigen Einigung vom 10. Dezember 2026 soll die EZB die Grenze innerhalb einer EU-Obergrenze festlegen, die der Rat bestimmt; einen Betrag nennen die Mitteilungen zur Einigung nicht.",
+      "stand": "geeinigt",
+      "parlament": "Die Obergrenze soll die Kommission auf Empfehlung der EZB festlegen und mindestens alle zwei Jahre überprüfen; das Parlament will dabei voll mitentscheiden. Unternehmen sollen eingehende Zahlungen höchstens 24 Stunden halten dürfen.",
+      "rat": "Will auf Empfehlung der EZB selbst eine Obergrenze festlegen, innerhalb derer die EZB die Haltegrenze bestimmt; die Obergrenze soll mindestens alle zwei Jahre überprüft werden. Das Verfahren hatte die Eurogruppe im September 2025 gebilligt. Eine Höhe steht nicht fest.",
+      "ezb": "Soll die Haltegrenze nach allen Positionen innerhalb der Obergrenze festlegen. Hat auf Bitte der Gesetzgeber Grenzen von 500 bis 3.000 € je Person durchgerechnet und betont, dass das keine Festlegung ist. Präsidentin Christine Lagarde sprach am 9. Dezember 2026 laut Reuters von rund 3.000 € je Person.",
+      "aktualisiert": "2026-12-10",
+      "sources": [
+        {
+          "name": "Europäisches Parlament: Pressemitteilung vom 10. Dezember 2026 „Digital euro deal: innovation to secure sovereignty, privacy and stability“",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Rat der EU: Pressemitteilung vom 10. Dezember 2026 „Single currency package: Council and Parliament secure agreement on digital euro and cash safeguards“",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Reuters vom 10. Dezember 2026: EU institutions agree on legal framework for digital euro (über Yahoo Finance)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/eu-institutions-agree-legal-framework-031645523.html",
+          "lang": "en",
+          "paywall": false,
+          "typ": "presse",
+          "meinung": false
+        },
+        {
+          "name": "Rat der EU: Verhandlungsmandat zum digitalen Euro, Dok. 16695/25 (Dezember 2025)",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-16695-2025-INIT/en/pdf",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Europäisches Parlament: Pressemitteilung vom 23. Juni 2026 zur Position des Wirtschaftsausschusses",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20260622IPR45912/digital-euro-meps-want-to-ensure-sovereignty-privacy-and-financial-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Agence Europe vom 8. Dezember 2026: Universal access to digital euro and payment fees at heart of latest negotiations between European Parliament and EU Council",
+          "url": "https://agenceurope.eu/en/bulletin/article/13999/17/universal-access-to-digital-euro-and-payment-fees-at-heart-of-latest-negotiations-between-european-parliament-and-eu-council",
+          "lang": "en",
+          "paywall": false,
+          "typ": "presse",
+          "meinung": false
+        },
+        {
+          "name": "EZB: Preparation phase of a digital euro – Closing report (Oktober 2025)",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/progress/html/ecb.deprp202510.en.html",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "meldungen": [
+        "2025-10-30-ezb-naechste-phase",
+        "2025-12-19-rat-legt-verhandlungsposition-fest",
+        "2026-06-23-wirtschaftsausschuss-beschliesst-position",
+        "2026-12-08-trilog-digitalen-euro-universeller-zugang-verguetung",
+        "2026-12-10-einigung-verordnung-digitaler-euro"
+      ],
+      "id": "haltegrenze"
+    },
+    {
+      "title": "Händlerentgelte und Vergütung der Zahlungsdienstleister",
+      "kurz": "Was darf Händlern für die Annahme berechnet werden, und wie werden Zahlungsdienstleister für den Vertrieb vergütet? Nach der vorläufigen Einigung vom 10. Dezember 2026 soll für Händlerentgelte und Entgelte zwischen Anbietern eine durchschnittliche Obergrenze für den Euroraum gelten, niedrigere nationale Obergrenzen sollen vorgehen; Zahlungen bis 10 € sollen entgeltfrei sein, und bis die tatsächlichen Kosten bekannt sind, soll sich die Vergütung an vergleichbaren digitalen Zahlungsmitteln orientieren.",
+      "stand": "geeinigt",
+      "parlament": "Will Händlerentgelte und Entgelte zwischen Anbietern deckeln; Offline-Zahlungen sollen gebührenfrei sein. Eine Zahlung mit digitalem Euro soll Händler nie mehr kosten als ein vergleichbares Zahlungsmittel.",
+      "rat": "Will die Entgelte in einer Übergangszeit von mindestens 5 und höchstens 10 Jahren am Niveau von Debitkarten deckeln. Danach sollen sie die Kosten effizienter Anbieter plus angemessene Gewinnmarge nicht übersteigen.",
+      "ezb": "Basisdienste sollen für Privatpersonen kostenlos sein, für Händler mit verhältnismäßig geringen Kosten verbunden. Das Eurosystem selbst will keine Gebühren erheben.",
+      "aktualisiert": "2026-12-10",
+      "sources": [
+        {
+          "name": "Europäisches Parlament: Pressemitteilung vom 10. Dezember 2026 „Digital euro deal: innovation to secure sovereignty, privacy and stability“",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Rat der EU: Pressemitteilung vom 10. Dezember 2026 „Single currency package: Council and Parliament secure agreement on digital euro and cash safeguards“",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Rat der EU: Verhandlungsmandat zum digitalen Euro, Dok. 16695/25 (Dezember 2025)",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-16695-2025-INIT/en/pdf",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Europäisches Parlament: Pressemitteilung vom 23. Juni 2026 zur Position des Wirtschaftsausschusses",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20260622IPR45912/digital-euro-meps-want-to-ensure-sovereignty-privacy-and-financial-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Agence Europe vom 8. Dezember 2026: Universal access to digital euro and payment fees at heart of latest negotiations between European Parliament and EU Council",
+          "url": "https://agenceurope.eu/en/bulletin/article/13999/17/universal-access-to-digital-euro-and-payment-fees-at-heart-of-latest-negotiations-between-european-parliament-and-eu-council",
+          "lang": "en",
+          "paywall": false,
+          "typ": "presse",
+          "meinung": false
+        },
+        {
+          "name": "EZB: Fragen und Antworten zum digitalen Euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Vorschlag für eine Verordnung zur Einführung des digitalen Euro, COM(2023) 369 (EUR-Lex)",
+          "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52023PC0369",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "meldungen": [
+        "2023-06-28-kommission-gesetzesvorschlag",
+        "2025-12-19-rat-legt-verhandlungsposition-fest",
+        "2026-06-23-wirtschaftsausschuss-beschliesst-position",
+        "2026-12-08-trilog-digitalen-euro-universeller-zugang-verguetung",
+        "2026-12-10-einigung-verordnung-digitaler-euro"
+      ],
+      "id": "haendlerentgelte"
+    },
+    {
+      "title": "Offline-Funktion und Datenschutz",
+      "kurz": "Wie privat sind Zahlungen, und welche Daten sehen Anbieter und Behörden? Nach der vorläufigen Einigung vom 10. Dezember 2026 soll der digitale Euro so gebaut sein, dass Zahlungen ohne Offenlegung personenbezogener Daten geprüft werden; die EZB soll keinen Zugriff auf Identitäten haben, und offline soll er ähnlich wie Bargeld funktionieren.",
+      "stand": "geeinigt",
+      "parlament": "Will Datenschutz durch Technik und Voreinstellungen, etwa mit Zero-Knowledge-Verfahren; Daten sollen nur verarbeitet werden, soweit es für den Betrieb unbedingt nötig ist. Die EZB soll keinen Zugriff auf Identitätsdaten haben.",
+      "rat": "Daten zu Offline-Zahlungen sollen weder Anbieter noch Zentralbanken speichern. Grenzen für Offline-Guthaben und -Zahlungen soll die Kommission festlegen; Mitgliedstaaten können niedrigere Zahlungsgrenzen beantragen, wenn das gegen Geldwäsche nötig ist.",
+      "ezb": "Plant Offline-Zahlungen mit Privatsphäre nahe am Bargeld. Online soll das Eurosystem keine Nutzerinnen und Nutzer identifizieren können.",
+      "aktualisiert": "2026-12-10",
+      "sources": [
+        {
+          "name": "Europäisches Parlament: Pressemitteilung vom 10. Dezember 2026 „Digital euro deal: innovation to secure sovereignty, privacy and stability“",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Rat der EU: Pressemitteilung vom 10. Dezember 2026 „Single currency package: Council and Parliament secure agreement on digital euro and cash safeguards“",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Rat der EU: Verhandlungsmandat zum digitalen Euro, Dok. 16695/25 (Dezember 2025)",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-16695-2025-INIT/en/pdf",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Europäisches Parlament: Pressemitteilung vom 23. Juni 2026 zur Position des Wirtschaftsausschusses",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20260622IPR45912/digital-euro-meps-want-to-ensure-sovereignty-privacy-and-financial-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "EZB: Der digitale Euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "meldungen": [
+        "2026-12-10-einigung-verordnung-digitaler-euro"
+      ],
+      "id": "offline-und-datenschutz"
+    },
+    {
+      "title": "Zugang für alle",
+      "kurz": "Muss jeder Mensch im Euroraum den digitalen Euro bekommen können, auch wenn Banken ihn ablehnen, etwa wegen Sanktionen von Drittstaaten? Nach der vorläufigen Einigung vom 10. Dezember 2026 sollen alle Menschen im Euroraum ihn nutzen können; wer kein herkömmliches Zahlungskonto hat, eine Behinderung oder geringe digitale Kenntnisse, soll ihn auf Wunsch über benannte Anbieter bekommen; zu Sanktionen sagt die Pressemitteilung des Parlaments nichts. Laut Damian Boeselager (Volt), der für die Grünen-Fraktion verhandelte, sollen ausgewählte Anbieter auch Menschen unter Sanktionen Zugang bieten.",
+      "stand": "geeinigt",
+      "parlament": "Will die Mitgliedstaaten verpflichten, den Zugang wirksam zu garantieren, auch wenn Banken ihn nicht anbieten: über einen öffentlichen Anbieter oder, wo es keinen gibt, über einen benannten privaten. Das soll auch für Menschen unter Sanktionen von Drittstaaten gelten.",
+      "rat": "Sieht vor, dass die Mitgliedstaaten Anbieter für Menschen ohne Bankkonto benennen. Eine Pflicht der Mitgliedstaaten, den Zugang in jedem Fall zu garantieren, will er bislang nicht in die Verordnung aufnehmen; ein hochrangiger Diplomat schloss nicht aus, die Frage auszuklammern.",
+      "ezb": "Sieht den digitalen Euro als öffentliches Gut, von dessen Nutzung niemand ausgeschlossen werden soll, auch Menschen ohne Bankkonto. Über die Regeln dafür entscheiden Parlament und Rat.",
+      "aktualisiert": "2026-12-10",
+      "sources": [
+        {
+          "name": "Europäisches Parlament: Pressemitteilung vom 10. Dezember 2026 „Digital euro deal: innovation to secure sovereignty, privacy and stability“",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Rat der EU: Pressemitteilung vom 10. Dezember 2026 „Single currency package: Council and Parliament secure agreement on digital euro and cash safeguards“",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "Agence Europe vom 8. Dezember 2026: Universal access to digital euro and payment fees at heart of latest negotiations between European Parliament and EU Council",
+          "url": "https://agenceurope.eu/en/bulletin/article/13999/17/universal-access-to-digital-euro-and-payment-fees-at-heart-of-latest-negotiations-between-european-parliament-and-eu-council",
+          "lang": "en",
+          "paywall": false,
+          "typ": "presse",
+          "meinung": false
+        },
+        {
+          "name": "Rat der EU: Verhandlungsmandat zum digitalen Euro, Dok. 16695/25 (Dezember 2025)",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-16695-2025-INIT/en/pdf",
+          "lang": "en",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        },
+        {
+          "name": "netzpolitik.org vom 10. Dezember 2026: Parlament und EU-Länder einigen sich auf Digitalen Euro",
+          "url": "https://netzpolitik.org/2026/digitales-bezahlen-parlament-und-eu-laender-einigen-sich-auf-digitalen-euro/",
+          "lang": "de",
+          "paywall": false,
+          "typ": "presse",
+          "meinung": false
+        },
+        {
+          "name": "EZB: Fragen und Antworten zum digitalen Euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.de.html",
+          "lang": "de",
+          "paywall": false,
+          "typ": "amtlich",
+          "meinung": false
+        }
+      ],
+      "meldungen": [
+        "2026-11-19-trilogrunde-ohne-einigung",
+        "2026-12-08-trilog-digitalen-euro-universeller-zugang-verguetung",
+        "2026-12-10-einigung-verordnung-digitaler-euro",
+        "2026-12-10-einigung-digitalen-euro-boeselager-nennt-details-ngos"
+      ],
+      "id": "zugang-fuer-alle"
+    }
+  ]
+}

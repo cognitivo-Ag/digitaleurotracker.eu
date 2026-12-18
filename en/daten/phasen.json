@@ -1,0 +1,50 @@
+{
+  "quelle": "Digital Euro Tracker",
+  "url": "https://digitaleurotracker.eu/en/offene-daten/",
+  "titel": "Project phases",
+  "beschreibung": "Phases of the Eurosystem from the investigation to a possible first issuance. Where `anzeige` is given, the period is not known to the day; `von` and `bis` then only place the phase.",
+  "sprache": "en",
+  "uebersetzung": "Machine-translated from German. German version: https://digitaleurotracker.eu/de/daten/phasen.json",
+  "stand": "2026-12-14",
+  "lizenz": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "namensnennung": "Digitaler-Euro-Tracker, cognitivo AG"
+  },
+  "hinweis": "Independent information service. Not a service of the ECB or any EU institution.",
+  "daten": [
+    {
+      "name": "Investigation phase",
+      "von": "2021-10-01",
+      "bis": "2023-10-31",
+      "beschreibung": "The Eurosystem works out the design, distribution and technology of a digital euro."
+    },
+    {
+      "name": "Preparation phase",
+      "von": "2023-11-01",
+      "bis": "2025-10-31",
+      "beschreibung": "Rulebook, selection of technical service providers and testing. The legislative procedure runs in parallel."
+    },
+    {
+      "name": "Technical readiness",
+      "von": "2025-11-01",
+      "beschreibung": "The ECB simply calls it the next phase: building the technology for a possible issuance. The ECB Governing Council decided on the transition on 30 October 2025. The ECB can only issue the digital euro once the regulation is in force."
+    },
+    {
+      "kennung": "pilot",
+      "name": "Pilot",
+      "von": "2027-07-01",
+      "bis": "2028-12-31",
+      "anzeige": "Second half of 2027 to second half of 2028",
+      "beschreibung": "12 months of beta operation with 36 payment service providers, selected merchants and Eurosystem staff; an extension of up to 6 months is possible. The ECB confirms the start in the second half of 2027 in its progress report of December 2026.",
+      "geplant": true
+    },
+    {
+      "name": "Possible first issuance",
+      "von": "2029-01-01",
+      "anzeige": "Date open",
+      "beschreibung": "Whether and when the ECB issues the digital euro will only be decided by the ECB Governing Council once the regulation is in force; under the agreement between Parliament and the Council, its decision is to be followed by a preparation period of at least 24 months. In 2025, the ECB had aimed for readiness in 2029, provided the regulation was adopted in 2026; since December 2026, it no longer names a year.",
+      "geplant": true
+    }
+  ]
+}
